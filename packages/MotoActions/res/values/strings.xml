@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="device_settings_app_name">Moto Actions</string>
+    <string name="ambient_display_gestures_title">Ambient display gestures</string>
+    <string name="moto_gestures_panel_title">Moto gestures</string>
+    <string name="device_gestures_panel_summary">Configure device gestures</string>
+    <string name="actions_title">Actions</string>
+    <string name="chop_chop_gesture_title">Chop-chop</string>
+    <string name="chop_chop_gesture_summary">Shake twice to toggle flashlight</string>
+    <string name="hand_wave_silencer_title">Wave to silence</string>
+    <string name="hand_wave_silencer_summary">Wave hand over screen to silence incoming calls</string>
+    <string name="flip_to_mute_title">Flip to mute</string>
+    <string name="flip_to_mute_summary">Place phone face down to silence notifications and calls</string>
+    <string name="lift_to_silence_title">Lift to silence</string>
+    <string name="lift_to_silence_summary">Lift phone to silence incoming calls</string>
+    <string name="ambient_display_title">Ambient display</string>
+    <string name="ambient_display_enable_title">Ambient display</string>
+    <string name="ambient_display_enable_summary">Wake screen when you receive notifications</string>
+    <string name="ambient_display_always_on_title">Always on</string>
+    <string name="ambient_display_always_on_summary">Show time, notification icons, and other info</string>
+    <string name="pick_up_gesture_title">Pick up</string>
+    <string name="pick_up_gesture_summary">Pulse notifications when you pick up the phone</string>
+    <string name="hand_wave_gesture_title">Hand wave</string>
+    <string name="hand_wave_gesture_summary">Pulse notifications on hand wave</string>
+    <string name="pocket_gesture_title">Pocket</string>
+    <string name="pocket_gesture_summary">Pulse notifications on removal from pocket</string>
+</resources>
