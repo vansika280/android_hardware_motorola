@@ -1,0 +1,3 @@
+hal_attribute_service(hal_motopp, vendor_hal_motopp_service)
+binder_call(hal_motopp_client, hal_motopp_server)
+binder_call(hal_motopp_server, hal_motopp_client)
