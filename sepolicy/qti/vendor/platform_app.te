@@ -1,3 +1,14 @@
 # MotCamera3
 get_prop(platform_app, audio_config_prop)
 get_prop(platform_app, vendor_audio_prop)
+
+hal_client_domain(platform_app, hal_motopp)
+hal_client_domain(platform_app_36, hal_motopp)
+typeattribute platform_app halclientdomain;
+typeattribute platform_app hal_camera_client;
+allow platform_app hal_camera:memfd_file { read write getattr map };
+allow hal_camera platform_app:memfd_file { read write getattr map };
+typeattribute platform_app_36 halclientdomain;
+typeattribute platform_app_36 hal_camera_client;
+allow platform_app_36 hal_camera:memfd_file { read write getattr map };
+allow hal_camera platform_app_36:memfd_file { read write getattr map };
